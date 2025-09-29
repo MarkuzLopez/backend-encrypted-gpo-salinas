@@ -1,12 +1,14 @@
 const express = require('express');
 const crypto = require('crypto');
 const fs = require('fs');
+const cors = require('cors');
 
 const app = express();
 // port different conflict with the encryption service
 const port = 3001; 
 
 app.use(express.json());
+app.use(cors());
 
 // --- Configuración de RSA ---
 

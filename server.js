@@ -1,11 +1,13 @@
 const express = require('express');
 const crypto = require('crypto');
 const fs = require('fs');
+const cors = require('cors');
 
 const app = express();
 const port = 3000;
 
 app.use(express.json());
+app.use(cors())
 
 // --- Configuration  RSA ---
 // 1. Load the Public Key (PEM)
